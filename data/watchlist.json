@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:35:20.989Z",
+  "lastUpdated": "2026-12-04T21:49:36.965Z",
   "items": [
     {
       "group": "PORTAFOLIO",
@@ -452,13 +452,13 @@
       "priority": "Media",
       "note": "Buen activo, pero esta demasiado en verde.",
       "updatedAt": "2026-12-04T20:18:04.000Z",
-      "sourceStatus": "precio actualizado desde Yahoo Finance Chart publico (CATD.BA)",
+      "sourceStatus": "fuente publica stale: ultimo dato de Yahoo Finance Chart publico (CATD.BA)",
       "bidAskStatus": "bid/ask no provisto por la fuente publica; se conserva ultimo valor conocido",
       "spread": 0.509337860780989,
       "signal": "MANTENER",
       "source": "Yahoo Finance Chart publico",
       "sourceSymbol": "CATD.BA",
-      "sourceReliability": "reliable",
+      "sourceReliability": "stale",
       "signalStatus": "senal calculada"
     },
     {
@@ -623,12 +623,12 @@
       "signalStatus": "senal calculada"
     }
   ],
-  "lastUpdatedArgentina": "04/12/2026, 18:35:20 America/Argentina/Buenos_Aires",
+  "lastUpdatedArgentina": "04/12/2026, 18:49:36 America/Argentina/Buenos_Aires",
   "nextUpdate": "2026-12-07T13:35:00.000Z",
   "nextUpdateArgentina": "07/12/2026, 10:35:00 America/Argentina/Buenos_Aires",
   "source": "Yahoo Finance Chart publico via GitHub Actions",
-  "runId": "47430047514",
-  "buildId": "47430047514.1-546de40",
+  "runId": "47432313288",
+  "buildId": "47432313288.1-f94a052",
   "updateStatus": "OK",
   "updateError": "",
   "timeZone": "America/Argentina/Buenos_Aires",
