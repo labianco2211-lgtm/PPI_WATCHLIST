@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T21:53:47.788Z",
+  "lastUpdated": "2026-12-16T22:03:28.938Z",
   "items": [
     {
       "group": "PORTAFOLIO",
@@ -176,13 +176,13 @@
       "priority": "Baja",
       "note": "Fuera de cartera salvo nuevo gatillo claro.",
       "updatedAt": "2026-12-16T20:27:12.000Z",
-      "sourceStatus": "precio actualizado desde Yahoo Finance Chart publico (ITAD.BA)",
+      "sourceStatus": "fuente publica stale: ultimo dato de Yahoo Finance Chart publico (ITAD.BA)",
       "bidAskStatus": "bid/ask no provisto por la fuente publica; se conserva ultimo valor conocido",
       "spread": 1.376389624139746,
       "signal": "MANTENER",
       "source": "Yahoo Finance Chart publico",
       "sourceSymbol": "ITAD.BA",
-      "sourceReliability": "reliable",
+      "sourceReliability": "stale",
       "signalStatus": "senal calculada"
     },
     {
@@ -590,13 +590,13 @@
       "priority": "Media",
       "note": "Volatil. Mirar solo en retroceso.",
       "updatedAt": "2026-12-16T20:30:01.000Z",
-      "sourceStatus": "precio actualizado desde Yahoo Finance Chart publico (URAD.BA)",
+      "sourceStatus": "fuente publica stale: ultimo dato de Yahoo Finance Chart publico (URAD.BA)",
       "bidAskStatus": "bid/ask no provisto por la fuente publica; se conserva ultimo valor conocido",
       "spread": 0.27210884353740916,
       "signal": "MANTENER",
       "source": "Yahoo Finance Chart publico",
       "sourceSymbol": "URAD.BA",
-      "sourceReliability": "reliable",
+      "sourceReliability": "stale",
       "signalStatus": "senal calculada"
     },
     {
@@ -623,12 +623,12 @@
       "signalStatus": "senal calculada"
     }
   ],
-  "lastUpdatedArgentina": "16/12/2026, 18:53:47 America/Argentina/Buenos_Aires",
+  "lastUpdatedArgentina": "16/12/2026, 19:03:28 America/Argentina/Buenos_Aires",
   "nextUpdate": "2026-12-17T13:35:00.000Z",
   "nextUpdateArgentina": "17/12/2026, 10:35:00 America/Argentina/Buenos_Aires",
   "source": "Yahoo Finance Chart publico via GitHub Actions",
-  "runId": "49914244201",
-  "buildId": "49914244201.1-1ede40e",
+  "runId": "49916119024",
+  "buildId": "49916119024.1-7e37851",
   "updateStatus": "OK",
   "updateError": "",
   "timeZone": "America/Argentina/Buenos_Aires",
