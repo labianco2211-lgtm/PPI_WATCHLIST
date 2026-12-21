@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:48:17.717Z",
+  "lastUpdated": "2026-12-21T21:57:03.999Z",
   "items": [
     {
       "group": "PORTAFOLIO",
@@ -623,12 +623,12 @@
       "signalStatus": "senal calculada"
     }
   ],
-  "lastUpdatedArgentina": "21/12/2026, 18:48:17 America/Argentina/Buenos_Aires",
+  "lastUpdatedArgentina": "21/12/2026, 18:57:03 America/Argentina/Buenos_Aires",
   "nextUpdate": "2026-12-22T13:35:00.000Z",
   "nextUpdateArgentina": "22/12/2026, 10:35:00 America/Argentina/Buenos_Aires",
   "source": "Yahoo Finance Chart publico via GitHub Actions",
-  "runId": "50907067359",
-  "buildId": "50907067359.1-7bec987",
+  "runId": "50908702004",
+  "buildId": "50908702004.1-c59a745",
   "updateStatus": "OK",
   "updateError": "",
   "timeZone": "America/Argentina/Buenos_Aires",
