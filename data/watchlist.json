@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T19:38:24.761Z",
+  "lastUpdated": "2026-12-24T19:47:46.660Z",
   "items": [
     {
       "group": "PORTAFOLIO",
@@ -291,14 +291,14 @@
       "priority": "Alta",
       "note": "Nucleo. Sumar solo si corrige mas.",
       "updatedAt": "2026-12-24T18:11:23.000Z",
-      "sourceStatus": "precio actualizado desde Yahoo Finance Chart publico (NVDAD.BA)",
+      "sourceStatus": "fuente publica stale: ultimo dato de Yahoo Finance Chart publico (NVDAD.BA)",
       "bidAskStatus": "bid/ask no provisto por la fuente publica; se conserva ultimo valor conocido",
       "spread": 0.3116883116883235,
-      "signal": "REVISAR COMPRA",
+      "signal": "MANTENER",
       "source": "Yahoo Finance Chart publico",
       "sourceSymbol": "NVDAD.BA",
-      "sourceReliability": "reliable",
-      "signalStatus": "senal calculada"
+      "sourceReliability": "stale",
+      "signalStatus": "senal REVISAR COMPRA bloqueada por fuente stale"
     },
     {
       "group": "PORTAFOLIO",
@@ -623,12 +623,12 @@
       "signalStatus": "senal calculada"
     }
   ],
-  "lastUpdatedArgentina": "24/12/2026, 16:38:24 America/Argentina/Buenos_Aires",
+  "lastUpdatedArgentina": "24/12/2026, 16:47:46 America/Argentina/Buenos_Aires",
   "nextUpdate": "2026-12-24T20:05:00.000Z",
   "nextUpdateArgentina": "24/12/2026, 17:05:00 America/Argentina/Buenos_Aires",
   "source": "Yahoo Finance Chart publico via GitHub Actions",
-  "runId": "51654374157",
-  "buildId": "51654374157.1-9368727",
+  "runId": "51655723516",
+  "buildId": "51655723516.1-723933d",
   "updateStatus": "OK",
   "updateError": "",
   "timeZone": "America/Argentina/Buenos_Aires",
