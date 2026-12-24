@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T00:10:00.762Z",
+  "lastUpdated": "2026-12-24T19:38:24.761Z",
   "items": [
     {
       "group": "PORTAFOLIO",
@@ -282,23 +282,23 @@
       "ticker": "NVDAD",
       "name": "NVIDIA",
       "currency": "US$",
-      "price": 6.13,
-      "dailyChange": -0.9693053311793295,
+      "price": 6.26,
+      "dailyChange": 4.857621440536014,
       "bid": 9.61,
       "ask": 9.64,
       "buyTrigger": 9.5,
       "sellTrigger": null,
       "priority": "Alta",
       "note": "Nucleo. Sumar solo si corrige mas.",
-      "updatedAt": "2026-12-23T19:26:30.000Z",
-      "sourceStatus": "fuente publica stale: ultimo dato de Yahoo Finance Chart publico (NVDAD.BA)",
+      "updatedAt": "2026-12-24T18:11:23.000Z",
+      "sourceStatus": "precio actualizado desde Yahoo Finance Chart publico (NVDAD.BA)",
       "bidAskStatus": "bid/ask no provisto por la fuente publica; se conserva ultimo valor conocido",
       "spread": 0.3116883116883235,
-      "signal": "MANTENER",
+      "signal": "REVISAR COMPRA",
       "source": "Yahoo Finance Chart publico",
       "sourceSymbol": "NVDAD.BA",
-      "sourceReliability": "stale",
-      "signalStatus": "senal REVISAR COMPRA bloqueada por fuente stale"
+      "sourceReliability": "reliable",
+      "signalStatus": "senal calculada"
     },
     {
       "group": "PORTAFOLIO",
@@ -623,12 +623,12 @@
       "signalStatus": "senal calculada"
     }
   ],
-  "lastUpdatedArgentina": "23/12/2026, 21:10:00 America/Argentina/Buenos_Aires",
-  "nextUpdate": "2026-12-24T13:35:00.000Z",
-  "nextUpdateArgentina": "24/12/2026, 10:35:00 America/Argentina/Buenos_Aires",
+  "lastUpdatedArgentina": "24/12/2026, 16:38:24 America/Argentina/Buenos_Aires",
+  "nextUpdate": "2026-12-24T20:05:00.000Z",
+  "nextUpdateArgentina": "24/12/2026, 17:05:00 America/Argentina/Buenos_Aires",
   "source": "Yahoo Finance Chart publico via GitHub Actions",
-  "runId": "51470308117",
-  "buildId": "51470308117.1-45c026b",
+  "runId": "51654374157",
+  "buildId": "51654374157.1-9368727",
   "updateStatus": "OK",
   "updateError": "",
   "timeZone": "America/Argentina/Buenos_Aires",
